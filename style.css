@@ -1,0 +1,52 @@
+body{
+  background-color: bisque;
+  margin: 0px;
+}
+h1{
+  text-align: center;
+  color: red;
+  font-size: 60px;
+}
+p{
+  text-align: center;
+  color: darkblue;
+  font-size: 30px;
+}
+#start{
+  
+  margin-left: 20px;
+  background-color: lightblue;
+  border: none;
+border-radius: 10px;
+color: blueviolet;
+font-size: 30px;
+padding: 10px 20px;
+cursor: pointer;
+
+}
+#container{
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center
+  ;
+}
+#dice{
+  margin-top: 50px;
+   background-color: lightblue;
+  border: none;
+border-radius: 10px;
+font-size: 30px;
+padding: 10px 20px;
+cursor: pointer;
+}
+#rollButton{
+  background-color: lightgreen;
+  border: none;
+  border-radius: 10px;
+  color: darkgreen;
+  font-size: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-top: 20px;
+}
